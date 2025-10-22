@@ -1,0 +1,86 @@
+================================================================================
+  ✅ BOT TOKEN CONFIGURED! NOW GET YOUR CHAT ID (30 SECONDS)
+================================================================================
+
+GREAT NEWS! I've configured your bot token:
+✅ TELEGRAM_BOT_TOKEN = 8432789085:AAF601JC5PV3WzKJMrLSaM7AbaPfdPykjoI
+
+NOW YOU JUST NEED ONE MORE THING - YOUR CHAT ID!
+
+================================================================================
+
+📱 GET YOUR CHAT ID NOW (30 SECONDS):
+======================================
+
+I just opened Telegram @userinfobot for you.
+
+DO THIS:
+--------
+
+1. In the Telegram window that opened:
+   - If you see the bot, click "START"
+   - If Telegram asks you to login, login first
+
+2. The bot will send you a message with your info
+
+3. Look for this line:
+   
+   Id: 1234567890
+       ^^^^^^^^^^
+       THIS IS YOUR CHAT ID!
+
+4. COPY just the number (example: 1234567890)
+
+5. PASTE IT HERE IN CHAT (just reply with the number)
+
+================================================================================
+
+EXAMPLE OF WHAT YOU'LL SEE:
+============================
+
+@userinfobot will send:
+
+    👤 User Info
+    
+    Id: 987654321          ← COPY THIS NUMBER!
+    First name: John
+    Username: @johndoe
+    Language: en
+
+Just copy the number after "Id:" and send it to me!
+
+================================================================================
+
+⚡ QUICK STEPS:
+===============
+
+1. ✅ Bot opened in Telegram (@userinfobot)
+2. Click "START" button
+3. Bot shows your info
+4. Copy the ID number
+5. Send it to me here
+
+That's it!
+
+================================================================================
+
+WHAT HAPPENS NEXT:
+==================
+
+After you give me your Chat ID:
+
+1. I'll update script.js with it (takes 5 seconds)
+2. You refresh the browser (F5)
+3. Click the SOS button
+4. You get a Telegram message with your location!
+5. DONE! ✅
+
+================================================================================
+
+WAITING FOR YOUR CHAT ID...
+============================
+
+Just reply with the number (like: 1234567890)
+
+================================================================================
+
